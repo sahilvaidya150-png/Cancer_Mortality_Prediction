@@ -1,16 +1,14 @@
-# 🩺 Cancer Mortality Rate Prediction
+# Cancer Mortality Rate Prediction
 
-## 📌 Project Overview
+## Project Overview
 
-This project analyzes cancer-related data and predicts **cancer death rate (`TARGET_deathRate`)** using Machine Learning.
+This project focuses on analyzing cancer-related data and predicting cancer mortality rates using machine learning regression techniques.
 
-## 📊 Dataset
+## Problem Statement
 
-- **Dataset:** `cancer_reg.csv`
-- **Rows:** 3,047
-- **Target:** `TARGET_deathRate`
+The objective is to explore the relationship between available dataset features and cancer mortality rates and evaluate whether regression models can estimate the target variable.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -20,45 +18,42 @@ This project analyzes cancer-related data and predicts **cancer death rate (`TAR
 - Scikit-learn
 - Jupyter Notebook
 
-## 🔍 Project Steps
+## Project Workflow
 
-1. Data Loading
+1. Data Collection
 2. Data Cleaning
-3. Missing Value Handling
-4. Outlier Detection
-5. Correlation Analysis
-6. Feature Selection
-7. Train-Test Split
-8. Linear Regression
-9. Polynomial Regression
-10. Model Evaluation
-11. Data Visualization
+3. Exploratory Data Analysis
+4. Feature Selection
+5. Model Training
+6. Model Evaluation
 
-## 🤖 Machine Learning Models
+## Models Used
 
 - Linear Regression
-- Polynomial Regression (Degree 2)
-- Polynomial Regression (Degree 3)
+- Polynomial Regression
 
-## 📈 Evaluation Metrics
+## Evaluation Metrics
+
+Report the actual results produced by your notebook:
 
 - MAE
 - MSE
 - RMSE
 - R² Score
 
-## 📁 Project Files
+## Limitations
 
-```text
-Cancer_Project/
-│
-├── cancer_reg.csv
-├── Data_cleaning.ipynb
-└── README.md
+The model's performance depends on the quality, completeness and representativeness of the dataset. Predictions should not be interpreted as individual medical diagnoses.
+
+## How to Run
+
+```bash
+git clone YOUR_ACTUAL_REPOSITORY_URL
+cd Cancer_Mortality_Prediction
+pip install -r requirements.txt
+jupyter notebook
 ```
 
-## 👨‍💻 Author
+## Acknowledgements
 
-**Sameer Dhanjode**
-
-`Python` `Pandas` `NumPy` `Machine Learning` `Data Analysis`
+Credit the original dataset, project references and any collaborators accurately.
