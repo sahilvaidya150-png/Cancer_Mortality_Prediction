@@ -1,59 +1,77 @@
-# Cancer Mortality Rate Prediction
+# 🧬 Cancer Mortality Rate Prediction
 
-## Project Overview
+A machine-learning regression project exploring whether the available dataset features can be used to estimate a cancer mortality-rate target.
 
-This project focuses on analyzing cancer-related data and predicting cancer mortality rates using machine learning regression techniques.
+> **Research/learning project only.** It is not a medical diagnostic tool, patient-level risk calculator, or substitute for clinical judgment.
 
-## Problem Statement
+## Objective
 
-The objective is to explore the relationship between available dataset features and cancer mortality rates and evaluate whether regression models can estimate the target variable.
+Explore relationships between dataset features and the mortality-rate target, prepare the data for regression, train baseline models, and evaluate prediction error.
 
-## Technologies Used
+## Technologies
 
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- scikit-learn
 - Jupyter Notebook
 
-## Project Workflow
+## Workflow
 
-1. Data Collection
-2. Data Cleaning
-3. Exploratory Data Analysis
-4. Feature Selection
-5. Model Training
-6. Model Evaluation
+1. Inspect the dataset schema, units, and provenance.
+2. Check missing values, duplicates, and invalid values.
+3. Perform exploratory data analysis.
+4. Define the target and predictors.
+5. Split data into training and test sets.
+6. Fit preprocessing on training data only.
+7. Train and compare regression baselines.
+8. Evaluate predictions and inspect residuals.
 
-## Models Used
+## Models listed in the project
 
 - Linear Regression
 - Polynomial Regression
 
-## Evaluation Metrics
+## Evaluation
 
-Report the actual results produced by your notebook:
+Add the actual notebook results here after rerunning the analysis:
 
-- MAE
-- MSE
-- RMSE
-- R² Score
+| Metric | Result |
+|---|---:|
+| MAE | _Add measured value_ |
+| MSE | _Add measured value_ |
+| RMSE | _Add measured value_ |
+| R² | _Add measured value_ |
 
-## Limitations
+Do not publish placeholder values as model results. Include the split strategy and random seed alongside the metrics.
 
-The model's performance depends on the quality, completeness and representativeness of the dataset. Predictions should not be interpreted as individual medical diagnoses.
-
-## How to Run
+## Run locally
 
 ```bash
-git clone YOUR_ACTUAL_REPOSITORY_URL
+git clone https://github.com/sahilvaidya150-png/Cancer_Mortality_Prediction.git
 cd Cancer_Mortality_Prediction
-pip install -r requirements.txt
+python -m pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 jupyter notebook
 ```
 
-## Acknowledgements
+Open the project notebook and run all cells in order.
 
-Credit the original dataset, project references and any collaborators accurately.
+## Limitations
+
+- Dataset source, target definition, units, and representativeness must be documented.
+- Aggregate mortality patterns must not be interpreted as individual clinical predictions.
+- A single split can produce unstable performance estimates.
+- Correlation does not imply causation.
+
+## Recommended next steps
+
+- Add the dataset citation and data dictionary.
+- Add a pinned `requirements.txt`.
+- Use a reproducible train/test split and cross-validation.
+- Compare against a simple baseline.
+- Add residual plots and measured results.
+- Include a clear disclaimer in any app or demo.
+
+## Author
+
+**Sahil Vaidya** · [GitHub](https://github.com/sahilvaidya150-png)
